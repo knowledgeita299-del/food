@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Meal History | Waste Less</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="glass-container">
+        
+        <div class="navbar">
+            <div class="user-info">Hi, <span id="displayUsernameHist">Student</span></div>
+            <a href="index.html" class="logout-link" onclick="logout()">Log Out</a>
+        </div>
+
+        <h2 class="page-title" style="margin-bottom: 0.5rem;">Meal History</h2>
+        <div class="college-name" style="color: var(--primary); font-weight: 500; margin-bottom: 1.5rem; font-size: 1.1rem; text-align: center;">Excel Engineering College (Komarapalayam)</div>
+        <p class="description">
+            <span style="font-style: italic;">View your past meal selections and track your contribution to reducing food waste.</span><br><br>
+            🌍 “Consistency in small actions creates big impact.”
+        </p>
+
+        <div class="history-list" id="historyContainer">
+            <!-- Dynamically populated -->
+        </div>
+
+        <button type="button" class="btn-secondary" onclick="window.location.href='selection.html'" style="margin-top: 0">Back to Selection</button>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>

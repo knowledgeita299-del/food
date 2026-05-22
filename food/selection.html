@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Select Your Meal | Waste Less</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Outfit:wght@500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+    <div class="glass-container">
+        
+        <div class="navbar">
+            <div class="user-info">Hi, <span id="displayUsername">Student</span></div>
+            <a href="index.html" class="logout-link" onclick="logout()">Log Out</a>
+        </div>
+
+        <h2 class="page-title" style="margin-bottom: 0.5rem;">Meal Selection</h2>
+        <div class="college-name" style="color: var(--primary); font-weight: 500; margin-bottom: 1.5rem; font-size: 1.1rem; text-align: center;">Excel Engineering College (Komarapalayam)</div>
+        <p class="description">
+            <span style="font-style: italic;">Plan your meals in advance to help us prepare the right quantity of food.</span><br><br>
+            <span style="color: var(--primary); font-weight: 600;">✔ Select meals you will eat</span><br>
+            <span style="color: #ef4444; font-weight: 600;">❌ Skip meals you won’t attend</span>
+        </p>
+
+        <form id="selectionForm">
+            
+            <div class="meal-options">
+                
+                <div class="meal-card" id="card-breakfast">
+                    <div class="meal-header">
+                        <div class="meal-info">
+                            <span class="meal-icon">🌅</span>
+                            <span class="meal-name">Breakfast <span style="font-size: 0.85rem; font-weight: 500; color: #6b7280;">(7:30 AM – 9:00 AM)</span></span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="breakfast" name="meals" value="Breakfast" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="meal-items-list" id="items-breakfast">
+                        <label class="food-item"><input type="checkbox" name="breakfast_items" value="Idli & Sambar" checked> Idli & Sambar</label>
+                        <label class="food-item"><input type="checkbox" name="breakfast_items" value="Dosa & Chutney" checked> Dosa & Chutney</label>
+                        <label class="food-item"><input type="checkbox" name="breakfast_items" value="Pongal" checked> Pongal</label>
+                        <label class="food-item"><input type="checkbox" name="breakfast_items" value="Tea / Coffee" checked> Tea / Coffee</label>
+                    </div>
+                </div>
+
+                <div class="meal-card" id="card-lunch">
+                    <div class="meal-header">
+                        <div class="meal-info">
+                            <span class="meal-icon">🌞</span>
+                            <span class="meal-name">Lunch <span style="font-size: 0.85rem; font-weight: 500; color: #6b7280;">(12:30 PM – 2:00 PM)</span></span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="lunch" name="meals" value="Lunch" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="meal-items-list" id="items-lunch">
+                        <label class="food-item"><input type="checkbox" name="lunch_items" value="Rice" checked> Rice</label>
+                        <label class="food-item"><input type="checkbox" name="lunch_items" value="Sambar / Rasam" checked> Sambar / Rasam</label>
+                        <label class="food-item"><input type="checkbox" name="lunch_items" value="Vegetable Curry" checked> Vegetable Curry</label>
+                        <label class="food-item"><input type="checkbox" name="lunch_items" value="Curd" checked> Curd</label>
+                        <label class="food-item"><input type="checkbox" name="lunch_items" value="Papad" checked> Papad</label>
+                    </div>
+                </div>
+
+                <div class="meal-card" id="card-dinner">
+                    <div class="meal-header">
+                        <div class="meal-info">
+                            <span class="meal-icon">🌙</span>
+                            <span class="meal-name">Dinner <span style="font-size: 0.85rem; font-weight: 500; color: #6b7280;">(7:30 PM – 9:00 PM)</span></span>
+                        </div>
+                        <label class="toggle-switch">
+                            <input type="checkbox" id="dinner" name="meals" value="Dinner" checked>
+                            <span class="slider"></span>
+                        </label>
+                    </div>
+                    <div class="meal-items-list" id="items-dinner">
+                        <label class="food-item"><input type="checkbox" name="dinner_items" value="Chapati / Parotta" checked> Chapati / Parotta</label>
+                        <label class="food-item"><input type="checkbox" name="dinner_items" value="Kurma" checked> Kurma</label>
+                        <label class="food-item"><input type="checkbox" name="dinner_items" value="Rice" checked> Rice</label>
+                        <label class="food-item"><input type="checkbox" name="dinner_items" value="Dal / Gravy" checked> Dal / Gravy</label>
+                    </div>
+                </div>
+
+            </div>
+
+            <button type="submit" class="btn-primary">Submit / Confirm</button>
+            <button type="button" class="btn-secondary" onclick="window.location.href='history.html'">View History</button>
+        </form>
+
+        <div class="note" style="margin-top: 2rem;">
+            "Take only what you need. Let’s waste less together."
+        </div>
+
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
